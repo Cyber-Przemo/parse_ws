@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Studia Online Helper 5.2
+// @name         Studia Online Helper 5.2.
 // @namespace    http://tampermonkey.net/
 // @version      5.2
 // @description  Keeps lesson timer running + PDF downloads + auto-read simulation (all PDFs)
